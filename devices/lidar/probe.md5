@@ -1,0 +1,8 @@
+1d3315eac37c949f635fcc8f72616ede  lib/libpryon.so
+adaeee076f2b590a0467ddbee3700a2e  lib/libasp.so
+ffe6b367592a773c573eba5f90fab1a9  lib/libaspclient.so
+b110b50d1e009f35b7f95ba4433b2731  lib/libaudioflinger.so
+0febc3ca8c06aaeb3cae5da7d810a61f  vendor/lib/hw/audio.primary.mt8167.so
+27a74a6da6c5cab60c2a764b3f532289  lib/libwakewordserver_jni.so
+327c819957c35b3a37c644566eb91146  lib/libled_hal.so
+0edcd67fdbd6310d0861be79f7cbef43  bin/ledcontroller

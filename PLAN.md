@@ -8315,6 +8315,27 @@ IKCONFIG in it: MODVERSIONS, OVERLAY_FS=y, UBIFS, SQUASHFS), the MT7663 behind b
       downloads.  Then the volume curve on a MAX98396 board (board_vol_brownie's unit has the TAS5805M), the speaker gain's ceiling by ear on both amplifiers, the call channels and
       mSBC (cannoli's taken), Bluetooth audio, the recovery's download.
 
+## Lidar port (draft) — 2026-12-30
+
+See `devices/lidar/README.md` and `docs/re-lidar.md`.  The Echo Plus 2 (2018, L9D29R): `cupcake`'s software twin on
+`donut`'s SoC, worked out from the firmware alone (`update-kindle-lidar-NS6575_user_8338_0013323244164.bin`, sha256
+`45e987b2…`, Fire OS 6.5.7.5 NS6575/8338).  **A draft: nothing has run on an Echo Plus 2.**
+
+- [x] **Builds.**  `make DEVICE=lidar all`; `STUBS=1` byte-identical (`devices/lidar/stubs`, cupcake's; `tools/mkstubs.sh lidar`).
+      `libpryon`/`libopus`/`libz` are cupcake's byte for byte.  `audio_android.c` (OpenSL ES, no mixer), `wake_pryon.c`.
+- [x] **Wake word under qemu.**  `build/lidar/pryon_test -m <model copy>/pryon.manifest` detects "Alexa" in
+      `testdata/alexa_espeak.raw` (3.78–5.88 s), as cupcake; the model copied out of the rootfs (qemu's `faccessat`).
+- [x] **Registered** in the build matrix, issue templates, triage, README, MODELS (🚧), devices/README; `setup.sh`
+      `UNTESTED=1`, dry run walks; `scripts/setup.sh lidar --dry-run`, the device-walking unit tests.
+- [ ] **Not fitted, needs an Echo:** `board.sco` (this `mixer_paths.xml` has no `bt-sco` path), `board.speaker_gain`,
+      `board.call_mic`, the ring live (`led-probe.sh`), the TSL2540 raw channels, Thread/Zigbee (`RADIO_*`), Wi-Fi
+      motion (`nicRxFillRFB` at `nicRxProcessDataPacket+0x6c`, not `+0x50`; `device.mk` has no `KMOD`).
+- [ ] **Not measured:** the volume curve (the Dot 2's `board_vol_dot2` stands in; `make unit-volcurve` prints its `todo`).
+- [ ] **Getting in is third-party and hard:** no data port — wired BootROM (TRusselo's `echo-plus-2-fastboot-twrp`,
+      no licence: link only) or wire-free from Tripton's half-root (`echo-plus-2-root`, NS6575/8338N only).  Brick
+      rule: write `tee1` (Koboreru) last, reboot once.  Done by hand, never scripted.
+- [ ] **Not run on an Echo at all:** no backup, install, voice, sound or ring confirmed on hardware.
+
 ## Cheesecake port — 2026-12-07
 
 See `devices/cheesecake/README.md`.  The Echo Dot 5 with clock (C4E8S3): cannoli's platform, storage and boot chain

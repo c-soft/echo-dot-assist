@@ -20,6 +20,16 @@ What changed for people using the Echo, newest first. Details and measurements a
   A backup that broke off no longer blocks the next try; it is moved aside. It also offers to keep the PC from putting USB
   devices to sleep until it restarts.
 
+## 2026-12-30 — A draft port for the Echo Plus 2
+
+- **The Echo Plus 2 (2018, `lidar`) has a model directory**, worked out from its firmware. It is **untested**: it
+  builds, and the stock "Alexa" wake word model is detected under emulation, but nothing here has run on an Echo Plus
+  2. Read [the model's page](devices/lidar/README.md) before trying it. Getting into this Echo is third-party work
+  and the hardest of any model: it has no data port, so it is wires on test pads and the BootROM, or a wire-free path
+  on a unit that already has a half-root.
+- Speaker gain, phone calls and Wi-Fi motion are left off until they can be measured on the hardware; the volume curve
+  is the Echo Dot 2's placeholder.
+
 ## 2026-12-30 — A guided setup for the Echo Dot 5 with clock
 
 - **`scripts/setup.sh cheesecake` goes through the install with you**, on Linux: the tools, this project's layer, the

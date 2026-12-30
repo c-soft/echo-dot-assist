@@ -11,7 +11,7 @@ ones with the way into each; [`README.md`](README.md) here says how to add a mod
 | ❌ | Echo Plus 1st gen | ZE39KL | `sonar` | 2017-10-31 | *no known exploit yet* |
 | 🚧 | Echo Spot 1st gen | VN94DQ | `rook` | 2017-12-19 | tracked in [#69](https://github.com/Gamer92000/echo-dot-assist/issues/69) |
 | ✅ | Echo Dot 3rd gen | D9N29T | [`donut`](donut/README.md) | 2018-10-11 | added in [`6d5667b`](https://github.com/Gamer92000/echo-dot-assist/commit/6d5667b) |
-| ❌ | Echo Plus 2nd gen | L9D29R | `lidar` | 2018-10-11 | *no known exploit yet* |
+| 🚧 | Echo Plus 2nd gen | L9D29R | [`lidar`](lidar/README.md) | 2018-10-11 | untested: builds, Pryon verified under qemu; unlock is third-party, by hand |
 | ❌ | Echo Show 2nd gen | DW84JL | `bishop` | 2018-10-11 | *no known exploit yet* |
 | ✅ | Echo Input | C1125P | [`cupcake`](cupcake/README.md) | 2018-12-13 | added in [`8a993e8`](https://github.com/Gamer92000/echo-dot-assist/commit/8a993e8) |
 | ✅ | Echo Show 5 1st gen | H23K37 | [`checkers`](checkers/README.md) | 2019-06-26 | added in [`7745dca`](https://github.com/Gamer92000/echo-dot-assist/commit/7745dca) |
